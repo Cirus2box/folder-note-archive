@@ -1,0 +1,6 @@
+LIBRARY FolderNotePreview
+EXPORTS
+    DllGetClassObject
+    DllCanUnloadNow
+    DllRegisterServer
+    DllUnregisterServer
